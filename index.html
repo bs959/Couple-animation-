@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Rose for You — Couple Animation</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+<svg id="scene" viewBox="0 0 720 1280" role="img" aria-label="A boy offers a rose to a slightly chubby girl">
+ <defs>
+  <linearGradient id="silhouette" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dca6e8"/><stop offset=".52" stop-color="#a88bd5"/><stop offset="1" stop-color="#8298c9"/></linearGradient>
+  <linearGradient id="rose" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6b8ed"/><stop offset="1" stop-color="#b56bc9"/></linearGradient>
+  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="720" height="1280" fill="#05040b"/>
+ <g class="quote"><text x="360" y="170" text-anchor="middle">I Had No Words,</text><text x="360" y="224" text-anchor="middle">So I Gave You A Rose.</text><path d="M205 265H315 M405 265H515"/><path d="M360 252c-17-23-42 1 0 31 42-30 17-54 0-31Z"/></g>
+ <g class="figures" filter="url(#softGlow)">
+  <!-- Boy silhouette, facing right -->
+  <path class="shape boy" d="M206 390
+   C191 368 195 337 217 320 C234 307 260 308 276 324 C287 336 289 353 283 367
+   C279 380 267 389 253 393 L250 421
+   C274 430 291 450 299 482 L310 548 L320 581
+   C325 593 341 590 354 582 L383 563 C393 557 405 561 408 571 C410 580 402 587 391 593
+   L354 623 C335 638 315 637 296 625 L284 617 L291 723
+   C293 762 285 801 282 839 L274 1025 L282 1110 L302 1140
+   C309 1150 303 1160 289 1160 L208 1160 C196 1158 193 1149 202 1140 L222 1117 L219 1025
+   L207 843 L196 1025 L196 1117 L211 1141 C219 1153 212 1161 198 1161 L126 1161
+   C112 1159 110 1150 121 1141 L145 1116 L144 1020 L145 842
+   C139 799 135 756 140 713 L147 574 C148 520 158 467 181 439
+   C190 428 202 423 216 420Z"/>
+  <!-- Boy hair/face profile and jacket details -->
+  <path class="detail" d="M202 346 C204 319 229 307 251 313 C272 319 286 339 281 359 C269 348 257 345 245 350 C235 360 222 366 207 363 M254 393 C266 401 274 413 276 428 M181 468 C211 483 253 484 286 466 M207 610 C231 622 260 623 290 609"/>
+  <!-- Girl silhouette, fuller/chubby, facing left -->
+  <path class="shape girl" d="M492 405
+   C463 404 443 383 442 352 C440 319 462 294 491 294 C520 294 541 317 539 350
+   C538 365 531 378 520 388 C534 395 548 410 557 432
+   C574 471 579 520 573 565 L563 639
+   C559 674 567 709 583 746
+   C601 788 616 842 630 902 L646 971
+   C651 992 640 1007 619 1014 C577 1027 513 1028 471 1015
+   C451 1009 443 993 449 972 L470 899
+   C481 850 487 805 481 764
+   C474 731 463 699 461 668
+   C459 635 468 601 468 566
+   C467 537 455 518 440 500
+   L407 459 C398 448 399 435 408 429 C418 422 430 428 438 439
+   L473 479 C483 489 496 492 509 486
+   C526 480 537 466 536 448 C535 427 520 411 501 407Z"/>
+  <!-- Girl hair and profile -->
+  <path class="detail" d="M446 346 C447 310 474 291 504 299 C530 306 544 328 539 356 C527 339 510 333 492 339 C480 351 463 359 446 356 M535 329 C561 330 575 353 566 380 C562 393 552 402 539 407 M475 395 C464 413 456 435 454 458"/>
+  <!-- Girl skirt and legs are a distinct flowing dress shape -->
+  <path class="shape dress" d="M469 650 C491 674 536 681 565 653 C569 709 587 773 610 842 L646 973 C652 994 640 1008 619 1015 C575 1028 512 1028 471 1015 C450 1009 443 993 449 972 L470 899 C485 818 488 730 469 650Z"/>
+  <path class="detail" d="M481 693 C498 724 506 804 495 884 M550 691 C548 773 575 870 602 955"/>
+  <!-- Legs and shoes -->
+  <path class="shape" d="M479 1007 C477 1061 472 1110 459 1140 L449 1160 L507 1160 C521 1135 527 1094 531 1050 L538 1013Z"/>
+  <path class="shape" d="M559 1010 C573 1050 589 1090 600 1122 L596 1159 L649 1159 C661 1149 650 1134 637 1120 L616 1072 L600 1005Z"/>
+  <path class="shape" d="M448 1151 C431 1158 427 1170 440 1177 L508 1177 C518 1172 510 1161 496 1157Z M596 1150 C581 1159 579 1170 592 1177 L655 1177 C668 1171 657 1159 643 1156Z"/>
+  <!-- Hands near rose -->
+  <path class="detail hand-boy" d="M380 578 C395 570 406 569 415 576"/>
+  <path class="detail hand-girl" d="M407 449 C398 438 390 434 382 438"/>
+ </g>
+ <!-- Rose, centered between the two profiles -->
+ <g id="roseGroup" filter="url(#softGlow)">
+  <path class="stem" d="M390 595 C388 625 389 663 394 704"/>
+  <path class="leaf" d="M391 654 C366 635 354 648 373 667 C383 672 389 664 391 654Z"/>
+  <path class="leaf" d="M392 674 C416 651 430 667 411 685 C401 691 395 682 392 674Z"/>
+  <path class="petal" d="M389 579 C365 579 356 559 373 547 C369 527 391 518 402 535 C421 523 437 542 419 558 C418 580 397 590 389 579Z"/>
+  <path class="petal inner" d="M374 556 C382 536 405 538 411 555 C402 572 385 572 374 556Z"/>
+ </g>
+ <path class="ground" d="M100 1195 Q360 1204 620 1195"/>
+ <g class="tiny-stars"><circle cx="142" cy="295" r="2"/><circle cx="584" cy="277" r="2"/><circle cx="103" cy="820" r="2"/><circle cx="620" cy="795" r="2"/></g>
+</svg>
+<div class="controls"><button id="replay" type="button">↻ Replay</button><span>Space: replay · Esc: pause</span></div>
+</main><script src="script.js"></script>
+</body></html>
