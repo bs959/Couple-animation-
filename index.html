@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Couple Love Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene" aria-label="Animated couple and flower">
+    <div class="stars" aria-hidden="true"></div>
+    <svg id="art" viewBox="0 0 800 520" role="img" aria-label="Two people facing each other with a flower between them">
+      <defs>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="5" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f4d9ff"/>
+          <stop offset="1" stop-color="#9e83e8"/>
+        </linearGradient>
+      </defs>
+      <g id="figures" fill="none" stroke="#e9d7ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+        <!-- Left person -->
+        <path class="draw" d="M278 125 C245 125 226 151 229 184 C231 213 249 232 276 231 C305 230 322 206 320 175 C318 145 301 125 278 125 Z"/>
+        <path class="draw" d="M244 232 C211 252 194 294 198 354 L207 440 M308 232 C337 254 348 293 344 337 L334 440"/>
+        <path class="draw" d="M207 440 C244 458 299 458 334 440"/>
+        <path class="draw" d="M311 278 C337 290 354 307 372 325 C384 337 398 337 405 327"/>
+        <!-- Right person -->
+        <path class="draw" d="M520 125 C552 125 573 151 570 184 C568 213 549 232 522 231 C493 230 476 206 478 175 C480 145 497 125 520 125 Z"/>
+        <path class="draw" d="M554 232 C587 252 604 294 600 354 L591 440 M490 232 C461 254 450 293 454 337 L464 440"/>
+        <path class="draw" d="M464 440 C499 458 555 458 591 440"/>
+        <path class="draw" d="M489 278 C463 290 446 307 428 325 C416 337 402 337 395 327"/>
+      </g>
+      <g id="flower" stroke="#f8d5ff" stroke-width="5" stroke-linecap="round" fill="none" filter="url(#glow)">
+        <path class="draw" d="M400 333 C397 365 401 395 400 423"/>
+        <path class="draw" d="M400 390 C377 372 365 379 373 397 C383 407 393 401 400 390"/>
+        <path class="draw" d="M400 402 C422 383 435 390 427 407 C417 417 407 412 400 402"/>
+        <path class="draw" d="M400 329 C376 319 378 297 397 302 C399 281 421 282 423 303 C445 297 448 319 424 330 C418 350 406 350 400 329 Z"/>
+      </g>
+      <g id="fills" fill="url(#lavender)" opacity="0">
+        <path d="M278 125 C245 125 226 151 229 184 C231 213 249 232 276 231 C305 230 322 206 320 175 C318 145 301 125 278 125 Z M244 232 C211 252 194 294 198 354 L207 440 C244 458 299 458 334 440 L344 337 C348 293 337 254 308 232 Z"/>
+        <path d="M520 125 C552 125 573 151 570 184 C568 213 549 232 522 231 C493 230 476 206 478 175 C480 145 497 125 520 125 Z M554 232 C587 252 604 294 600 354 L591 440 C555 458 499 458 464 440 L454 337 C450 293 461 254 490 232 Z"/>
+      </g>
+    </svg>
+    <p class="hint">Press Space to replay · Esc to pause</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
